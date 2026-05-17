@@ -1,0 +1,190 @@
+.mood-history {
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.mood-history h2 {
+  color: #3c3577;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+.empty-state {
+  text-align: center;
+  color: #6b6b80;
+  font-size: 1.1rem;
+  padding: 3rem 1rem;
+}
+
+.history-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.date-group {
+  margin-bottom: 1rem;
+}
+
+.date-header {
+  color: #6d53c4;
+  margin: 1rem 0 1rem 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e9e7ff;
+}
+
+.entries-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.entry-card {
+  background: #ffffff;
+  border-left: 5px solid #667eea;
+  border-radius: 18px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 16px 34px rgba(106, 91, 255, 0.08);
+}
+
+.entry-card:hover {
+  transform: translateY(-2px);
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.entry-main {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.entry-emoji {
+  font-size: 2.25rem;
+}
+
+.entry-mood {
+  font-weight: 700;
+  color: #2d2b64;
+  font-size: 1rem;
+  text-transform: capitalize;
+}
+
+.entry-subtitle {
+  color: #6d6c8a;
+  font-size: 0.95rem;
+}
+
+.entry-after {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #3c3577;
+  font-weight: 600;
+}
+
+.improvement {
+  font-size: 0.95rem;
+}
+
+.improvement.positive {
+  color: #2e7d32;
+}
+
+.improvement.negative {
+  color: #d32f2f;
+}
+
+.entry-section {
+  margin-bottom: 1rem;
+}
+
+.entry-section h4 {
+  margin-bottom: 0.5rem;
+  font-size: 0.98rem;
+  color: #3c3577;
+}
+
+.entry-section p {
+  margin: 0;
+  color: #514f6f;
+  line-height: 1.6;
+}
+
+.entry-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: #eef2ff;
+  color: #3c3577;
+}
+
+.body-tag {
+  background: #f4f2ff;
+}
+
+.entry-note {
+  margin-top: 0.75rem;
+  color: #4f4d6a;
+  font-style: italic;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.delete-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .mood-history {
+    max-width: 100%;
+  }
+
+  .entry-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .entry-card {
+    padding: 1.25rem;
+  }
+}
